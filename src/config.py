@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 RAW, INTERIM, PROCESSED = DATA / "raw", DATA / "interim", DATA / "processed"
 LOGS, RESULTS, SQL_DIR, DOCS = ROOT / "logs", ROOT / "results", ROOT / "sql", ROOT / "docs"
+PLOTS = ROOT / "plots"               # рисунки работы 2 (в git не попадают)
+EDA_RESULTS = RESULTS / "eda"        # таблицы блокнота 03_eda
 
 RAW_BRANDED = RAW / "branded_food.csv"
 RAW_FOOD = RAW / "food.csv"          # необязательный: описание продукта (соединение по fdc_id)
@@ -72,3 +74,12 @@ UNIT_MAP = {"g": "g", "grm": "g", "gm": "g", "ml": "ml", "mlt": "ml",
 UNIT_TO_BASE = {"g": ("g", 1.0), "mg": ("g", 1e-3), "mcg": ("g", 1e-6), "ml": ("ml", 1.0)}
 # Повторы по ключу gtin_upc: "flag" - пометить последнюю версию, "drop" - оставить только её
 GTIN_DUP_POLICY = "flag"
+
+# ------------------------------------------------------------ разведочный анализ (работа 2)
+# Имена столбцов выбраны здесь один раз и дальше не переименовываются.
+EDA_TARGET = "serving_size_std"      # цель: размер порции в г или мл (единая шкала из работы 1)
+EDA_DATE = "modified_date"           # дата последнего изменения записи
+EDA_GROUP = "branded_food_category"  # группа: категория продукта (447 значений, повторяются)
+EDA_PERIOD = "M"                     # период ряда: месяц
+RARE_SHARE = 0.01                    # категория реже 1 % записей на диаграмме сливается в 'Прочие'
+Z_LIMIT = 3.0                        # правило 2: |z| > 3
