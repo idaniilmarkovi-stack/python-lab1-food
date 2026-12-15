@@ -83,3 +83,70 @@ EDA_GROUP = "branded_food_category"  # группа: категория прод
 EDA_PERIOD = "M"                     # период ряда: месяц
 RARE_SHARE = 0.01                    # категория реже 1 % записей на диаграмме сливается в 'Прочие'
 Z_LIMIT = 3.0                        # правило 2: |z| > 3
+
+# ------------------------------------------------------------ статистика, ряды, признаки, модели (работа 3)
+RANDOM_STATE = 42
+FEATURES_PARQUET = PROCESSED / "features.parquet"
+MODELS = ROOT / "models"             # обученные модели и важность признаков (в git не попадают)
+STATS_RESULTS = RESULTS / "stats"
+SERIES_RESULTS = RESULTS / "series"
+FEATURES_RESULTS = RESULTS / "features"
+CLUSTER_RESULTS = RESULTS / "clusters"
+MODEL_RESULTS = RESULTS / "models"
+FEATURES_MD = ROOT / "FEATURES.md"
+
+N_BOOT = 2000                        # повторов бутстрапа в итоговом расчёте (для отладки - 200)
+N_BOOT_DEBUG = 200
+
+# Гипотезы формулируются в блокноте 04 до расчёта; здесь только названия групп и дата.
+H1_GROUPS = ("Chocolate", "Candy")                      # гипотеза 1: Манн-Уитни
+H2_GROUPS = ("Popcorn, Peanuts, Seeds & Related Snacks", "Candy", "Cheese", "Cookies & Biscuits",
+             "Chips, Pretzels & Snacks", "Chocolate")   # гипотеза 2: Краскел-Уоллис
+H3_GROUP = "Ice Cream & Frozen Yogurt"                  # гипотеза 3: z-тест долей
+H3_DATE = "2020-01-01"               # срок перехода крупных производителей на новую этикетку FDA
+H3_LIMIT = 80.0                      # порция не меньше 80 г/мл (около 2/3 стакана мороженого)
+ALPHA = 0.05
+SIMPSON_FLAG = "has_sugar"           # слово sugar в составе
+TOP_GROUPS = 12                      # число крупнейших категорий для парадокса Симпсона
+
+# Ряд
+SERIES_SEASON = 12                   # месячный ряд, годовой цикл
+SERIES_WINDOW = 3                    # окно скользящего среднего
+SERIES_EWM_ALPHA = 0.3
+SERIES_TAIL = 6                      # длина отложенного хвоста, периодов (не больше сезона)
+SERIES_K = 4                         # окно среднего для наивного прогноза
+BREAK_WINDOW = 6                     # окно поиска точки перелома, периодов
+INDEX_GROUPS = ("Candy", "Cheese", "Ice Cream & Frozen Yogurt", "Chips, Pretzels & Snacks", "Cookies & Biscuits")
+
+# Текст и признаки
+TEXT_COL = "ingredients"
+TEXT_SAMPLE = 300_000                # строк для частотного словаря и лексики во времени
+TFIDF_GROUPS = ("Candy", "Cheese", "Soda")
+WORD_FLAGS = ("sugar", "salt", "water", "milk", "flour", "oil", "organic")
+CONST_SHARE = 0.95                   # столбец, где одно значение занимает больше 95 %, отбрасывается
+CORR_LIMIT = 0.9                     # из пары с |r| > 0,9 остаётся один столбец
+
+# Кластеры и модели считаются на случайной выборке с фиксированным random_state
+CLUSTER_SAMPLE = 20_000
+MODEL_SAMPLE = 50_000
+DBSCAN_MAX_NOISE = 0.20
+TEST_SIZE = 0.2
+CV_FOLDS = 5
+DEPTHS = (1, 2, 4, 8, 16, None)
+
+# Колонки, которые нельзя подавать в модель: они сами содержат цель (утечка)
+LEAKAGE = {
+    "serving_size": "исходная запись цели до пересчёта единиц",
+    "serving_size_unit": "единица записана вместе с целью: «ml» почти однозначно означает напиток",
+    "serving_unit_std": "единица цели после пересчёта в г/мл",
+    "household_serving_fulltext": "текст «1 cup (240 ml)» повторяет значение цели",
+    "serving_size_missing": "флаг пропуска цели",
+    "serving_size_outlier_iqr": "флаг выброса, рассчитанный по цели",
+    "serving_size_outlier_mad": "флаг выброса, рассчитанный по цели",
+    "serving_size_implausible": "флаг, рассчитанный по цели",
+}
+
+H1_LIMIT = 3.0                       # различие медиан, важное для предметной области, г или мл
+H2_LIMIT = 3.0
+H3_LIMIT_PP = 5.0                    # различие долей, важное для предметной области, процентных пунктов
+CORR_SAMPLE = 500_000                # строк для матриц корреляции
