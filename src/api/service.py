@@ -55,6 +55,7 @@ def _num(value, digits: int):
 def _load_features(path) -> tuple[int, dict, dict, dict]:
     cols = [GROUP, TARGET] + LOOKUP_COLS
     df = pd.read_parquet(path, columns=cols)
+    total = len(df)
     df = df[df[GROUP].notna()]
     target = df[TARGET].astype("float64")
     by_group = target.groupby(df[GROUP], observed=True)
@@ -68,7 +69,7 @@ def _load_features(path) -> tuple[int, dict, dict, dict]:
     lookup = {str(name): {c: (None if pd.isna(row[c]) else float(row[c])) for c in LOOKUP_COLS}
               for name, row in agg.iterrows()}
     names = {name.casefold(): name for name in stats}
-    return len(df), names, stats, lookup
+    return total, names, stats, lookup
 
 
 def load() -> None:

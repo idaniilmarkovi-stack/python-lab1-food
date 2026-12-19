@@ -31,6 +31,9 @@ class ApiClient:
         except (httpx.InvalidURL, httpx.UnsupportedProtocol):
             raise ApiError(f"Неверный адрес сервера: {self.base_url}. "
                            "Проверьте переменную окружения API_URL, см. README.") from None
+        except httpx.RemoteProtocolError:
+            raise ApiError(f"По адресу {self.base_url} отвечает не наш сервис. "
+                           "Проверьте адрес в API_URL и запустите сервис, см. README.") from None
         except httpx.HTTPError as error:
             raise ApiError(f"Сбой связи с сервером {self.base_url}: {error}") from None
         try:
