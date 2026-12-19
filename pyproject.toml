@@ -15,6 +15,9 @@ dependencies = [
     "scipy (>=1.18.1,<2.0.0)",
     "scikit-learn (>=1.10.0,<2.0.0)",
     "statsmodels (>=0.15.0,<0.16.0)",
+    "fastapi (>=0.168.3,<0.169.0)",
+    "uvicorn (>=0.58.0,<0.59.0)",
+    "httpx (>=0.29.0,<0.30.0)",
 ]
 
 [tool.poetry]
@@ -24,6 +27,7 @@ package-mode = false
 jupyter = "^1.1"
 ipykernel = "^6.29"
 ruff = "^0.6"
+pytest = "^9.2.0"
 
 [tool.ruff]
 line-length = 100
