@@ -1,0 +1,16 @@
+{
+ "iqr_fences": [
+  -99.5,
+  240.5
+ ],
+ "n_iqr": 130406,
+ "n_z": 2,
+ "lab1": {
+  "маска_отмечено": 130406,
+  "serving_size_outlier_iqr": 79135,
+  "serving_size_outlier_iqr_пересечение": 46114,
+  "serving_size_outlier_mad": 133383,
+  "serving_size_outlier_mad_пересечение": 46114
+ },
+ "rows": 1981655
+}

@@ -1,0 +1,8 @@
+﻿,serving_size_std,package_weight_g,package_weight_ml,text_len,n_commas,days_since_start,category_share
+serving_size_std,0.0,-0.097,-0.056,-0.051,-0.044,-0.007,-0.004
+package_weight_g,-0.097,0.0,0.021,0.047,0.043,0.001,0.028
+package_weight_ml,-0.056,0.021,0.0,-0.028,-0.03,0.013,-0.015
+text_len,-0.051,0.047,-0.028,0.0,0.01,0.004,-0.084
+n_commas,-0.044,0.043,-0.03,0.01,0.0,0.007,-0.085
+days_since_start,-0.007,0.001,0.013,0.004,0.007,0.0,0.008
+category_share,-0.004,0.028,-0.015,-0.084,-0.085,0.008,0.0

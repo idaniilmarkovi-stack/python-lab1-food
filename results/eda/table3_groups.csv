@@ -1,0 +1,448 @@
+﻿branded_food_category,n,median,mean,missing_share
+"Popcorn, Peanuts, Seeds & Related Snacks",92148,30.0,31.5323,0.009734340408907409
+Candy,88871,30.0,30.487713,0.015370593331908046
+Cheese,81283,28.0,32.52767,0.01350835968160624
+Ice Cream & Frozen Yogurt,60793,85.0,87.60473,0.004622242692415245
+Cookies & Biscuits,53574,30.0,33.73924,0.00731698211819166
+"Chips, Pretzels & Snacks",50996,28.0,29.52961,0.022668444583888933
+Breads & Buns,47233,45.0,49.037327,0.002688798086083882
+"Pickles, Olives, Peppers & Relishes",44432,28.0,46.852375,0.006639359020525747
+Chocolate,41507,35.0,37.037914,0.021683089599344688
+"Fruit & Vegetable Juice, Nectars & Fruit Drinks",41255,240.0,246.15756,0.009283723185068477
+"Snack, Energy & Granola Bars",40136,44.0,44.77244,0.014500697628064581
+"Cakes, Cupcakes, Snack Cakes",38176,71.0,73.6429,0.0075440067057837385
+Cereal,36800,40.0,43.276604,0.009592391304347827
+Yogurt,36729,170.0,168.03558,0.02706308366685725
+"Seasoning Mixes, Salts, Marinades & Tenderizers",34319,2.0,8.663514,0.008362714531309188
+Soda,32978,355.0,327.20346,0.026411547092000727
+Other Snacks,31912,28.0,16470.664,0.023815492604662824
+Pasta by Shape & Type,31275,56.0,70.59918,0.0018864908073541167
+Dips & Salsa,30462,30.0,33.099155,0.010701858052655768
+"Ketchup, Mustard, BBQ & Cheese Sauce",29521,17.0,20.150267,0.012838318485146168
+Salad Dressing & Mayonnaise,27670,30.0,24.883371,0.016696783520057823
+Wholesome Snacks,27014,40.0,58.346138,0.005182497964018657
+Frozen Dinners & Entrees,26485,241.0,233.47562,0.01691523503870115
+Water,26436,355.0,355.82144,0.006695415342714481
+Pre-Packaged Fruit & Vegetables,26280,85.0,104.10046,0.007876712328767124
+Milk,22621,240.0,224.77805,0.00839927500994651
+Frozen Appetizers & Hors D'oeuvres,22097,85.0,97.34734,0.012445128297959
+Frozen Vegetables,20917,85.0,89.83412,0.006215040397762586
+"Pepperoni, Salami & Cold Cuts",20841,56.0,48.08846,0.01089199174703709
+Canned Vegetables,20601,121.0,120.47497,0.0057764186204553175
+Other Drinks,19763,240.0,281.51254,0.010423518696554166
+"Sausages, Hotdogs & Brats",18850,57.0,66.29697,0.006790450928381963
+Powdered Drinks,18604,15.0,26.736198,0.01918942162975704
+Vegetable & Cooking Oils,18433,15.0,13.020795,0.0064015624152335485
+Baking Decorations & Dessert Toppings,17554,9.0,15.353365,0.023926170673350802
+Crackers & Biscotti,17403,28.0,27.184242,0.006205826581623858
+Pizza,17253,139.0,138.35799,0.007303077725612937
+Frozen Fish & Seafood,16877,112.0,109.774445,0.0032588730224565976
+Prepared Pasta & Pizza Sauces,16627,124.0,106.32525,0.006435316052204246
+Canned Fruit,15108,124.0,123.98692,0.003375694996028594
+"Oriental, Mexican & Ethnic Sauces",15013,18.0,31.859673,0.009058815693066009
+Canned & Bottled Beans,15000,130.0,127.06257,0.0029333333333333334
+"Cake, Cookie & Cupcake Mixes",14799,39.0,40.833294,0.024461112237313332
+Tomatoes,14564,121.0,96.39891,0.007621532546003845
+"Jam, Jelly & Fruit Spreads",13482,20.0,20.725456,0.018098205014092865
+Other Soups,13318,227.0,164.16466,0.008184412073884968
+Nut & Seed Butters,12412,32.0,32.995518,0.01353528843055108
+"Croissants, Sweet Rolls, Muffins & Other Pastries",11756,61.0,70.90875,0.008421231711466486
+Other Deli,11726,156.0,202.38705,0.008783899027801467
+Frozen Fruit & Fruit Juice Concentrates,11209,140.0,125.59698,0.005174413417789276
+Canned Soup,10727,245.0,242.3178,0.01715297846555421
+"Energy, Protein & Muscle Recovery Drinks",10493,237.0,177.8474,0.005432192890498427
+Meat/Poultry/Other Animals Prepared/Processed,9935,84.0,74.15562,0.01610468042274786
+Processed Cereal Products,9529,39.0,52.673676,0.002203798929583377
+Iced & Bottle Tea,9421,340.0,321.93564,0.02398896083218342
+Biscuits/Cookies,9127,30.0,31.981606,0.015886928892297578
+Other Meats,9048,112.0,101.6911,0.009725906277630416
+Milk Additives,9010,15.0,26.879013,0.008546059933407325
+Other Cooking Sauces,8920,15.0,34.632435,0.010650224215246636
+Rice,8789,45.0,50.812416,0.003072021845488679
+Syrups & Molasses,8433,30.0,40.730736,0.01351832088224831
+"Granulated, Brown & Powdered Sugar",8388,4.0,8.217714,0.005960896518836433
+Butter & Spread,8356,14.0,15.007062,0.007898516036381044
+Other Frozen Desserts,8213,99.0,102.704735,0.004018020211859248
+Herbs & Spices,8125,1.0,5.2018228,0.0096
+Plant Based Milk,8106,240.0,228.91245,0.0055514433752775726
+Vegetable and Lentil Mixes,8049,35.0,36.934345,0.005839234687538825
+Cream,7796,30.0,28.448492,0.009492047203694202
+Prepared Soups,7709,240.0,256.3684,0.029316383447918017
+Non Alcoholic Beverages Ready to Drink,7534,360.0,338.08868,0.025617202017520574
+Pasta Dinners,7278,70.0,79.5214,0.03805990656773839
+Mexican Dinner Mixes,7252,45.0,48.31831,0.006894649751792609
+Snacks,7053,28.0,34.12699,0.003969941868708351
+"Bacon, Sausages & Ribs",6813,17.0,32.81211,0.015998825774255102
+Tea Bags,6665,2.0,29.33195,0.016054013503375843
+Chewing Gum & Mints,6503,2.7,4.244452,0.039673996616946025
+Crusts & Dough,6368,38.0,43.672455,0.029993718592964826
+"Entrees, Sides & Small Meals",6222,125.0,130.4107,0.012054001928640309
+Flours & Corn Meal,6031,30.0,30.599096,0.005471729398109766
+Canned Seafood,5650,63.0,73.139694,0.00495575221238938
+Puddings & Custards,5512,92.0,74.20661,0.03011611030478955
+Honey,5412,21.0,20.708624,0.004988913525498891
+Frozen Patties and Burgers,5381,112.0,107.11053,0.007433562534844824
+Chili & Stew,5330,240.0,217.04349,0.007879924953095686
+Deli Salads,5266,110.0,120.99665,0.010444360045575389
+Cooked & Prepared,5238,85.0,100.74386,0.0074455899198167235
+Other Grains & Seeds,5099,41.0,40.47424,0.004902922141596391
+Fish & Seafood,5050,84.0,86.023994,0.006336633663366337
+Frozen Bread & Dough,4970,50.0,55.37278,0.005633802816901409
+Bread & Muffin Mixes,4928,30.0,32.644577,0.011972402597402598
+Meat/Poultry/Other Animals Unprepared/Unprocessed,4825,112.0,131.67197,0.009119170984455959
+"Frozen Breakfast Sandwiches, Biscuits & Meals",4819,128.0,136.2775,0.020958705125544718
+Sauces/Spreads/Dips/Condiments,4811,43.0,59.87103,0.017252130534192476
+Canned Tuna,4795,71.0,74.47357,0.003962460896767466
+Baking/Cooking Mixes/Supplies,4625,40.0,47.60606,0.0036756756756756758
+"Frozen Pancakes, Waffles, French Toast & Crepes",4597,70.0,78.86878,0.004568196649989123
+Vegetables Prepared/Processed,4413,130.0,120.643814,0.030591434398368457
+Canned Condensed Soup,4372,125.0,124.917595,0.013266239707227814
+Bread,4348,57.0,65.68866,0.05013799448022079
+"French Fries, Potatoes & Onion Rings",4295,85.0,84.31005,0.017462165308498253
+All Noodles,4249,56.0,74.32709,0.004000941397975994
+"Gelatin, Gels, Pectins & Desserts",4031,21.0,40.20799,0.04738278342842967
+Lunch Snacks & Combinations,3919,85.0,100.78102,0.02245470783363103
+Frozen Prepared Sides,3843,117.5,131.55278,0.0117096018735363
+Prepared Subs & Sandwiches,3830,198.0,195.97644,0.004699738903394256
+Baking Additives & Extracts,3797,14.0,20.14283,0.0076376086383987355
+Alcohol,3783,90.0,95.30536,0.006608511763150938
+Flavored Rice Dishes,3779,56.0,64.08356,0.006615506747816882
+Gravy Mix,3718,9.0,31.514688,0.015868746637977407
+Eggs & Egg Substitutes,3648,50.0,51.00856,0.0013706140350877192
+Canned Meat,3569,56.0,67.8864,0.003922667413841412
+Dough Based Products / Meals,3389,107.0,165.35805,0.010917674830333431
+Yogurt/Yogurt Substitutes,3383,150.0,138.37137,0.0026603606266627253
+Meat/Poultry/Other Animals - Prepared/Processed,3325,89.87,96.80775,0.0
+Sport Drinks,3321,360.0,389.70145,0.022282445046672688
+Liquid Water Enhancer,3291,2.0,20.432976,0.03767851716803403
+Savoury Bakery Products,3289,141.75,151.41786,0.0012161751292186075
+Flavored Snack Crackers,3202,30.0,28.0247,0.007495315427857589
+"Poultry, Chicken & Turkey",3098,112.0,113.91751,0.006455777921239509
+Plant Based Water,2942,250.0,291.5021,0.002379333786539769
+Sweet Bakery Products,2673,72.0,78.50193,0.004863449307893753
+Other Condiments,2465,15.0,15.621714,0.008113590263691683
+Prepared Wraps and Burittos,2355,184.0,186.14268,0.007643312101910828
+Pizza Mixes & Other Dry Dinners,2343,106.0,127.88093,0.012804097311139564
+Pastry Shells & Fillings,2325,85.0,76.23575,0.004301075268817204
+Confectionery Products,2039,35.0,44.348526,0.0004904364884747426
+"Frozen Bacon, Sausages & Ribs",1882,85.0,78.039925,0.004250797024442083
+Vegetable Based Products / Meals,1837,86.0,105.21156,0.0010887316276537834
+"Frozen Poultry, Chicken & Turkey",1819,112.0,109.18697,0.003298515667949423
+Sandwiches/Filled Rolls/Wraps,1795,119.0,117.306816,0.02618384401114206
+Desserts/Dessert Sauces/Toppings,1714,89.0,81.642815,0.013418903150525088
+Coffee,1675,14.0,51.814884,0.025671641791044777
+Meat/Poultry/Other Animals Sausages Prepared/Processed,1620,50.0,52.07185,0.019135802469135803
+Sushi,1571,225.0,222.11745,0.007001909611712286
+Fruit Prepared/Processed,1532,40.0,73.957756,0.015665796344647518
+Stuffing,1509,28.0,40.04764,0.01855533465871438
+Shellfish Unprepared/Unprocessed,1482,112.0,103.24291,0.0
+Vegetarian Frozen Meats,1427,81.0,83.1772,0.011913104414856343
+Non Alcoholic Beverages - Ready to Drink,1420,360.0,335.94763,0.0
+Specialty Formula Supplements,1155,14.6,70.30485,0.0
+Herbs/Spices/Extracts,1149,240.0,182.02881,0.026979982593559618
+Vegetables - Prepared/Processed,1137,126.0,123.30327,0.0
+"Breakfast Sandwiches, Biscuits & Meals",1136,129.0,132.58905,0.02112676056338028
+"Frozen Sausages, Hotdogs & Brats",1125,57.0,67.19548,0.006222222222222222
+Fish Unprepared/Unprocessed,1091,112.0,116.96609,0.0
+Biscuits/Cookies (Shelf Stable),1048,30.0,29.333015,0.0
+Meal Replacement Supplements,828,237.0,198.15948,0.007246376811594203
+Grains/Flour,812,30.0,37.47031,0.0
+Ready-Made Combination Meals,791,269.0,269.1469,0.0
+Non Alcoholic Beverages – Ready to Drink,788,360.0,347.80142,0.0
+Cheese/Cheese Substitutes,774,28.0,56.79602,0.003875968992248062
+Other Frozen Meats,733,112.0,103.8133,0.004092769440654843
+Pasta/Noodles,700,232.0,208.16856,0.007142857142857143
+"Pancakes, Waffles, French Toast & Crepes",634,55.0,58.152122,0.0031545741324921135
+Grain Based Products / Meals,607,85.0,144.39513,0.0
+Oils Edible,586,15.0,8.588805,0.0
+Fish – Unprepared/Unprocessed,545,112.0,116.86606,0.0
+Cereals Products - Ready to Eat (Shelf Stable),512,45.0,43.34375,0.0
+Cereal/Muesli Bars,469,35.0,36.215992,0.0
+Weight Control,466,237.0,186.49377,0.002145922746781116
+Breakfast Drinks,430,237.0,186.21445,0.002325581395348837
+Meat/Poultry/Other Animals – Unprepared/Unprocessed,412,112.0,109.65534,0.0
+Non Alcoholic Beverages Not Ready to Drink,410,34.0,83.93268,0.007317073170731708
+Prepared/Preserved Foods Variety Packs,408,206.345,194.93718,0.0
+Coffee/Tea/Substitutes,380,411.0,406.4621,0.0
+Meat/Poultry/Other Animals – Prepared/Processed,380,84.0,73.897896,0.0
+Meat/Poultry/Other Animals Sausages - Prepared/Processed,379,56.0,63.544308,0.0
+Pickles/Relishes/Chutneys/Olives,344,28.0,29.014534,0.0
+Fruit - Prepared/Processed,339,40.0,75.03422,0.0
+Health Care,325,360.0,255.69814,0.006153846153846154
+Chips/Crisps/Snack Mixes - Natural/Extruded (Shelf Stable),322,28.0,27.61708,0.0
+Meat/Poultry/Other Animals - Unprepared/Unprocessed,309,112.0,109.16505,0.0
+Vegetables – Prepared/Processed,305,130.0,120.80984,0.0
+Bread/Bakery Products Variety Packs,283,57.0,75.335686,0.0
+Fish Prepared/Processed,269,113.0,126.86567,0.0037174721189591076
+Non Alcoholic Beverages - Not Ready to Drink,235,38.0,38.085106,0.0
+Vegetable Based Products / Meals - Not Ready to Eat (Frozen),227,85.0,108.38326,0.0
+Nuts/Seeds Prepared/Processed,217,30.0,29.8894,0.0
+Pies/Pastries - Sweet (Shelf Stable),216,50.0,58.75926,0.0
+Bread (Frozen),215,57.0,63.623257,0.0
+Butter/Butter Substitutes,210,14.0,12.917143,0.0
+Fruit - Prepared/Processed (Shelf Stable),194,22.0,33.61464,0.0
+Miscellanious,187,35.0,51.147568,0.0106951871657754
+Cream/Cream Substitutes,177,15.0,14.881356,0.0
+Cakes - Sweet (Frozen),156,76.5,92.333336,0.0
+Baby/Infant Foods/Beverages,153,113.0,187.95425,0.0
+Green Supplements,143,3.5,4.765734,0.0
+Nuts/Seeds - Prepared/Processed,136,30.0,29.5375,0.0
+Sweet Spreads,122,32.0,29.622952,0.0
+Chicken - Prepared/Processed,114,91.5,97.447365,0.0
+Meat/Poultry/Other Animals Sausages – Prepared/Processed,112,52.0,50.24107,0.0
+Fruit/Nuts/Seeds Combination,107,36.28739,37.817852,0.0
+Baking,106,2.0,6.5800977,0.03773584905660377
+Frozen Fish/Seafood,104,100.0,88.88461,0.0
+Drinks Flavoured - Ready to Drink,89,60.0,155.05618,0.0
+Eggs/Eggs Substitutes,88,35.0,43.784092,0.0
+Confectionery,86,25.0,29.643024,0.0
+Digestive & Fiber Supplements,86,10.0,49.875294,0.011627906976744186
+Sugars/Sugar Substitute Products,85,39.6,49.333176,0.0
+Milk/Milk Substitutes,81,38.0,101.53086,0.0
+Alcoholic Beverages,78,100.0,100.0,0.0
+Herbal Supplements,77,5.0,43.24235,0.0
+Pies/Pastries/Pizzas/Quiches - Savoury (Frozen),74,141.0,129.66216,0.0
+Dairy/Egg Based Products / Meals,74,46.0,72.27027,0.0
+Fats Edible,73,14.0,13.931507,0.0
+Baking/Cooking Mixes (Shelf Stable),73,38.0,43.123287,0.0
+Fish - Prepared/Processed,70,113.0,122.671425,0.0
+Breakfast Foods,70,30.0,31.642857,0.0
+Spreads,66,10.0,13.659091,0.0
+Tea and Infusions/Tisanes,66,480.0,469.04544,0.0
+Confection & Snacks,65,35.0,39.353848,0.0
+Seasonings/Preservatives/Extracts Variety Packs,63,5.0,7.7619047,0.0
+Canned Fish and Meat,61,67.0,69.18033,0.0
+Vegetables - Prepared/Processed (Shelf Stable),60,125.0,118.433334,0.0
+Children's Nutritional Supplements,58,237.0,156.57759,0.0
+"Includes products from mature animals of the genus Bos that have been subjected to one or more further manufacturing processes such as being cooked, dried, cured, ground, or reformed.",58,89.869,111.52566,0.0
+"Condiments, Oils & Dressing",54,30.0,24.248148,0.0
+Yogurt (Perishable),54,170.0,154.57408,0.0
+Dough Based Products / Meals - Not Ready to Eat - Savoury (Shelf Stable),52,57.0,58.576923,0.0
+Prepared Meals,51,309.0,258.2098,0.0
+Sauces - Cooking (Shelf Stable),48,10.0,27.291666,0.0
+Non Alcoholic Beverages – Not Ready to Drink,48,33.0,76.5375,0.0
+Vitamins,47,10.0,33.340427,0.0
+Fruit – Prepared/Processed,44,40.0,50.386364,0.0
+Soups - Prepared (Shelf Stable),43,245.0,311.90698,0.0
+Sandwiches/Filled Rolls/Wraps (Frozen),42,115.0,108.42857,0.0
+Baking/Cooking Supplies (Shelf Stable),39,26.0,26.358974,0.0
+Sauces,38,20.0,26.43421,0.0
+Seafood Miscellaneous,38,50.0,63.82895,0.0
+Dough Based Products / Meals - Not Ready to Eat - Savoury (Frozen),37,62.0,72.13513,0.0
+Dairy Foods/Yoghurts,34,170.0,136.76471,0.0
+"Fruits, Vegetables & Produce",33,36.0,47.863636,0.0
+Baking Accessories,33,4.0,8.09394,0.0
+Breakfast Cereals - Hot And Cold,32,47.5,81.90625,0.0
+Snack Foods - Other,31,40.0,57.32903,0.0
+Ice Cream/Ice Novelties (Shelf Stable),30,10.5,10.8,0.0
+Desserts (Frozen),28,85.0,81.96429,0.0
+Baking/Cooking Mixes (Perishable),28,36.0,42.0,0.0
+Cheese - Speciality,27,30.0,38.296295,0.0
+Nuts/Seeds – Prepared/Processed,27,28.0,28.592592,0.0
+"Drinks - Juices, Drinks and Cordials",26,200.0,187.42308,0.0
+Baking Needs,26,30.5,36.126923,0.0
+Food/Beverage/Tobacco Variety Packs,26,28.0,66.24769,0.0
+Vegetables Unprepared/Unprocessed (Shelf Stable),24,36.0,47.708332,0.0
+"Includes any products that can be described/observed as frozen food made from the curd of milk, separated from the whey, sometimes fermented, and usually pressed, cooked, smoked, matured, or heated and mixed with artificial ingredients, such as emulsifiers, colourings and flavourings. These products must be frozen to extend their consumable life. These products include natural, processed cheese, cheese with added ingredients, such as herbs and nuts, in blocks, rolls, slices, grated, cubes, spreadable and portions.",23,170.09,119.44708,0.0
+Sausages/Smallgoods,21,75.0,75.84286,0.0
+Fatty Acid Supplements,20,12.5,10.75,0.0
+Cereals Products - Not Ready to Eat (Shelf Stable),20,52.0,51.2,0.0
+Nuts/Seeds - Prepared/Processed (Shelf Stable),20,30.0,35.9,0.0
+Dressings/Dips (Shelf Stable),18,30.5,30.5,0.0
+Turkey - Unprepared/Unprocessed,18,100.0,100.666664,0.0
+Frozen Meals,17,100.0,150.17647,0.0
+Flour - Cereal/Pulse (Shelf Stable),17,30.0,30.0,0.0
+Frozen Chicken - Processed,17,110.0,121.64706,0.0
+Vegetables - Prepared/Processed (Frozen),17,92.0,108.05882,0.0
+Bread - Incl. Buns And Rolls,16,66.0,65.125,0.0
+"Includes any products that can be described/observed as a frozen substance, which can be heated and combined with other ingredients, such as pasta, rice and chicken, to produce a specific recipe, such as Bolognese, Carbonara, Chicken Korma or Thai Curry.",16,29.175,63.469376,0.0
+Baby/Infant – Foods/Beverages,16,102.0,156.625,0.0
+Shellfish Prepared/Processed,16,93.0,84.375,0.0
+Aquatic Invertebrates/Fish/Shellfish/Seafood Combination,15,113.0,124.6,0.0
+Vegetables Unprepared/Unprocessed (Frozen),15,100.0,104.144005,0.0
+Ice-Cream Take Home,15,51.0,53.066666,0.0
+Sugar And Flour,15,100.0,75.666664,0.0
+Snack Foods - Chips,15,25.0,46.066666,0.0
+Grains,15,47.0,73.4,0.0
+Peppers,14,0.5,0.5,0.0
+"Includes any products that can be described/observed as a quantity of shelf-stable, pre-mixed dough, batter or powder that is specifically intended to produce bread, cakes, biscuits, desserts, or other products. Products may be ready to use (where no additional ingredients need to be added to the mix prior to use) or require the addition of wet ingredients such as water, milk, oil, fat or egg. These products have been treated or packaged in such a way as to extend their consumable life. Excludes products such as Soups, Frozen or Perishable Baking Mixes, all Part Baked and Baked Products.",14,36.0,40.142857,0.0
+Oral Hygiene Products,13,2.3,2.2538462,0.0
+Beer,13,355.0,326.46155,0.0
+Popcorn (Shelf Stable),13,33.0,31.71923,0.0
+Coffee/Coffee Substitutes,13,411.0,374.46155,0.0
+Bacon,13,100.0,86.53846,0.0
+"Includes any products that can be described/observed as a savoury dough-based not ready to eat, prepared/processed product, such as Pasta, Gnocchi, Noodles or Batter, with other ingredients, such as meat, dairy, eggs, fish, vegetables and/or seasoning. An optional seasoning/flavour packet may be present. These ingredients form a valuable part of the product, such as the meat/tomato sauce in Spaghetti Bolognaise, or cheese sauce in Macaroni and Cheese. They may or may not contain a sauce. These products are not ready to eat and require cooking prior to consumption. These products may have a main component which is considered a meal without any additional components. These products must be fro",12,57.0,60.166668,0.0
+Biscuits Cracker,12,25.5,34.516666,0.0
+Dips/Hummus/Pate,12,25.0,28.333334,0.0
+Frozen Meat,12,100.0,98.583336,0.0
+Chicken - Unprepared/Unprocessed,11,142.0,138.54546,0.0
+"Includes products from animals of the domestic pig ( Sus Scrofa Domesticus) that have been subjected to one or more further manufacturing processes such as being cooked, dried, cured, ground, or reformed.",11,95.0,99.108734,0.0
+Meat Substitutes,11,153.66,165.36,0.0
+Cheese - Block,11,20.0,23.59091,0.0
+Milk/Cream - Shelf Stable,11,250.0,220.90909,0.0
+Vegetables - Unprepared/Unprocessed (Shelf Stable),11,49.0,60.909092,0.0
+Canned/Dried Veges,11,80.0,90.36364,0.0
+Snacks Other,11,50.0,63.81818,0.0
+"Includes any products that can be described/observed as a substance which can be heated and combined with other ingredients, such as pasta, rice and chicken, to produce a specific recipe, such as Bolognese, Carbonara, Chicken Korma or Thai Curry. These products have been treated or packaged in such a way as to extend their consumable life. Excludes products such as Sauces Dipping and Condiments and Savoury Spreads and Marinades, Perishable and Frozen Sauces Cooking.",10,9.0,8.0,0.0
+Vinegars/Cooking Wines,10,15.0,15.0,0.0
+Salad Dressings,10,12.5,32.5,0.0
+Vegetarian,10,115.0,216.7,0.0
+Drinks - Soft Drinks,10,250.0,315.0,0.0
+Biscuits Chocolate,10,23.5,25.75,0.0
+Berries/Small Fruit,10,32.9,36.41,0.0
+Fruits Unprepared/Unprocessed (Frozen),10,128.0,129.228,0.0
+Frozen Fruit,10,112.5,105.0,0.0
+Fruits - Unprepared/Unprocessed (Frozen),10,128.0,129.228,0.0
+Chickpeas,10,21.0,21.0,0.0
+Nuts/Seeds Unprepared/Unprocessed (Shelf Stable),10,30.0,30.0,0.0
+Drinks,9,52.0,79.888885,0.0
+Health Supplements and Vitamins,9,33.0,30.5,0.0
+Smoked fish,9,50.0,63.88889,0.0
+Cereal Products - Ready to Eat (Perishable),9,28.0,37.666668,0.0
+Herbs And Spices,9,10.0,8.611111,0.0
+Home Decoration & Supplies,8,27.0,23.3875,0.0
+Snacks Variety Packs,8,32.5,31.5,0.0
+Wrapped Snacks - Muesli Bars,8,24.5,35.625,0.0
+Snack Foods - Cereal Snacks,8,45.0,63.625,0.0
+Vegetables - Unprepared/Unprocessed (Frozen),8,90.0,87.875,0.0
+Antioxidant Supplements,8,15.0,42.25,0.0
+Salads,8,100.0,109.375,0.0
+Cakes and Slices,8,59.0,51.6875,0.0
+Dried Breads (Shelf Stable),8,31.5,33.0,0.0
+"Pickles, Relishes and Vinegar",7,32.0,34.42857,0.0
+Salami / Cured Meat,7,16.0,21.285715,0.0
+Taco Shells,7,28.0,30.857143,0.0
+Fruits Unprepared/Unprocessed (Shelf Stable),7,37.7,38.68571,0.0
+Snack Foods - Nuts,7,40.0,31.0,0.0
+Yogurt/Yogurt Substitutes (Perishable),7,170.0,145.57143,0.0
+"Includes products from animals of the species Meleagris gallopavo that have been subjected to one or more further manufacturing processes such as being cooked, dried, cured, ground, or reformed.",7,103.48,116.76714,0.0
+Frozen Foods,7,98.5,94.35714,0.0
+Desserts & Custard,7,125.0,89.57143,0.0
+Sauces- Cooking,7,37.0,61.5,0.0
+"Includes products from animals of the domestic pig ( Sus Scrofa Domesticus) that have been subjected to one or more further manufacturing processes such as being cooked, dried, cured, ground, or reformed. Specifically excludes Meat/Poultry Sausages - Prepared/Processed. Excludes Pork - Unprepared/Unprocessed.",6,97.759995,108.74167,0.0
+Fresh Meat,6,95.0,95.833336,0.0
+Fish Substitutes,6,166.555,175.955,0.0
+Biscuits Plain/Sweet,6,25.0,25.5,0.0
+Wrapped Snacks - Nut Bars,6,35.0,36.166668,0.0
+Fruits - Unprepared/Unprocessed (Shelf Stable),6,40.0,39.233334,0.0
+"Includes any products that can be described/observed as a leavened or unleavened, dough-based baked product. These products do not typically contain eggs and tend to have lower fat content than other dough products such as pastry. These products must be frozen to extend their consumable life. Includes such products as naan, chapatti, loaves, rolls, bagels, focaccia, ciabatta, baguette. Also includes rye bread, bread made from rice flour and part baked bread products. Excludes products such as Shelf-Stable and Perishable Bread Products, Dried Breads, Frozen Baking Mixes and Baking Supplies, and Pies and Pastries.",6,64.5,66.666664,0.0
+Herbs/Spices (Shelf Stable),6,5.0,5.0,0.0
+Kitchen Supplies,6,39.0,35.883335,0.0
+Pastries/Pies/Pizzas,6,160.0,127.5,0.0
+Frozen Potato,5,100.0,114.4,0.0
+Nuts/Seeds - Prepared/Processed (Out of Shell),5,32.0,32.4,0.0
+Media,5,34.0,34.0,0.0
+Cooking Oils and Fats,5,15.0,15.0,0.0
+"Includes any products that can be described/observed as a fine powder derived from grains, roots or tubers. These products have been treated or packaged in such a way as to extend their consumable life. Specifically excludes products such as Cornflour. Excludes products such as Whole Grains, Bread and Baking Mixes.",5,30.0,30.0,0.0
+Pasta/Noodles - Not Ready to Eat (Frozen),5,140.0,148.4,0.0
+Puddings and desserts,5,100.0,98.0,0.0
+Grain Based Products / Meals - Not Ready to Eat - Savoury (Shelf Stable),5,38.0,37.6,0.0
+Sports and Weight Management,5,366.0,366.4,0.0
+"Includes any products that can be described/observed as a pastry, biscuit or crumble based product filled or topped with a mixture of shredded/sliced savoury ingredients, commonly including meat, vegetables, eggs or other additive. Products must be frozen to extend their consumable life. Excludes products such as Perishable and Shelf Stable Savoury Pies, Pastries, Pizzas and Quiches, Sweet Pies/Tarts, and Potato Topped Meat Pies.",5,106.0,106.0,0.0
+"Includes any products that can be described/observed as a quantity of perishable, pre-mixed dough, batter or powder or other ingredients that is specifically intended to produce bread, cakes, biscuits, desserts, or other products. Products may be ready to use (where no additional ingredients need to be added to the mix prior to use) or require the addition of wet ingredients such as water, milk, oil, fat or egg. These products must be refrigerated to extend their consumable life. Excludes products such as Soups, Frozen or Shelf-Stable Baking Mixes, all Part Baked and Baked Products.",5,100.0,86.0,0.0
+Bread (Shelf Stable),5,71.0,67.0,0.0
+Minerals,5,2.8,2.8,0.0
+Ham/Cold Meats,4,75.0,70.0,0.0
+Frozen Pies/Savouries,4,125.0,127.5,0.0
+Fruits/Vegetables/Nuts/Seeds Variety Packs,4,35.300003,35.300003,0.0
+Grains/Cereal - Ready to Eat - (Shelf Stable),4,78.5,78.25,0.0
+"Includes any products that can be described/observed as a food made from ground pork, which may be prepared using a specific, regionally based process. The ground meat is mixed with other ingredients such as animal fat, salt, spices, herbs, vegetables or fruit and then typically packed in a casing, which may be link shaped or form a rope or ring, or sold without a casing such as bologna and some frankfurters. Some sausages are cooked during processing and may be preserved by curing, drying in cool air, or smoking.",4,36.572,36.572998,0.0
+Fruit - Prepared/Processed (Frozen),4,144.5,143.0,0.0
+Ready-Made Combination Meals - Not Ready to Eat (Frozen),4,372.5,369.8,0.0
+"Includes products from mature animals of the genus Bos that have been subjected to one or more further manufacturing processes such as being cooked, dried, cured, ground, or reformed. Specifically excludes Meat/Poultry Sausages - Prepared/Processed. Excludes Beef - Unprepared/Unprocessed.",4,120.485,128.35251,0.0
+Ice-Cream/Ice-Block Multi Pack,4,75.0,65.5,0.0
+Fresh Chicken - Processed,4,62.0,68.5,0.0
+Fish – Prepared/Processed,4,142.0,134.75,0.0
+Milk/Cream,4,250.0,300.0,0.0
+Pickled Vegetables,4,28.0,28.5,0.0
+Pies/Pastries - Sweet (Frozen),4,89.0,94.25,0.0
+Drinks - Powdered,4,600.0,453.75,0.0
+Egg Based Products / Meals - Not Ready to Eat (Frozen),4,53.5,53.5,0.0
+Eggs,4,54.0,60.5,0.0
+Other Sauces Dipping/Condiments/Savoury Toppings/Savoury Spreads/Marinades (Frozen),4,100.0,100.0,0.0
+Vitamins/Minerals/Nutritional Supplements,4,32.5,32.5,0.0
+Beef - Prepared/Processed,4,98.0,90.75,0.0
+Biscuits/Cookies (Frozen),3,43.0,38.0,0.0
+Extracts/Salt/Meat Tenderisers (Shelf Stable),3,240.0,186.0,0.0
+Children's Natural Remedies,3,22.0,19.666666,0.0
+Sugar Candy/Sugar Candy Substitutes Confectionery,3,13.0,13.666667,0.0
+Pasta,3,250.0,278.66666,0.0
+"Includes any products that can be described/observed as a liquid food made from the stock of meat, fish and/or vegetables, which may also contain some small solid pieces of meat, fish and/or vegetables. These products must be frozen to extend their consumable life.",3,170.1,189.0,0.0
+Frozen Desserts,3,50.0,50.0,0.0
+Rice & Grains,3,50.0,63.333332,0.0
+Vegetables,3,50.0,58.333332,0.0
+Vegetable Based Products / Meals - Not Ready to Eat (Shelf Stable),3,28.0,26.666666,0.0
+Fruit,3,6.0,14.0,0.0
+Wrapped Snacks - Cereal,3,22.0,22.333334,0.0
+Grain Based Products / Meals - Not Ready to Eat - Savoury (Frozen),3,112.0,119.333336,0.0
+Processed Cheese & Cheese Novelties,3,21.0,23.333334,0.0
+"Includes products from animals of the species Gallus gallus domesticus that have been subjected to one or more further manufacturing processes such as being cooked, dried, cured, ground, or reformed. Specifically excludes Meat/Poultry Sausages - Prepared/Processed. Excludes Chicken - Unprepared/Unprocessed.",3,82.0,86.0,0.0
+Frozen Chicken - Portions,3,100.0,113.333336,0.0
+Pork Sausages - Prepared/Processed,3,56.0,51.333332,0.0
+Childcare,2,21.0,21.0,0.0
+Vegetables – Unprepared/Unprocessed (Frozen),2,100.0,100.0,0.0
+Drinks - Energy Drinks,2,375.0,375.0,0.0
+"Includes all products which can be described/observed as a healthy food alternative to meat vegetable and egg proteins. These products are non animal based and an imitation of meat products, meant to simulate the taste and mouthfeel of real meat but are normally made from a combination of non animal based ingredients. Includes products such as soya, fungus, beans, lentils, peas and chickpeas based products. These products must be frozen to extend their consumable life.",2,166.555,166.555,0.0
+Dips - Shelf Stable,2,20.0,20.0,0.0
+Gardening,2,2.0,2.0,0.0
+Snack Foods - Corn Chips,2,25.0,25.0,0.0
+"Tea - Bags, Loose Leaf, Speciality",2,132.0,132.0,0.0
+Fruit/Nuts/Seeds Mixes - Prepared/Processed (Shelf Stable),2,34.5,34.5,0.0
+Frozen Snack,2,87.5,87.5,0.0
+Antipasto,2,25.0,25.0,0.0
+Desserts (Shelf Stable),2,35.0,35.0,0.0
+Other Sauces Dipping/Condiments/Savoury Toppings/Savoury Spreads/Marinades (Shelf Stable),2,60.0,60.0,0.0
+Nuts/Seeds - Unprepared/Unprocessed (In Shell),2,30.0,30.0,0.0
+Pasta - Instant Meals,2,250.0,250.0,0.0
+"Coffee - Instant, Roast and Ground",2,35.0,35.0,0.0
+Deli and Chilled Foods,2,75.0,75.0,0.0
+Pork - Prepared/Processed,2,56.0,56.0,0.0
+Ready To Drink,2,137.5,137.5,0.0
+Turkey - Prepared/Processed,2,70.0,70.0,0.0
+Pastry,1,156.0,156.0,0.0
+Cakes/Slices/Biscuits,1,14.0,14.0,0.0
+Vegetables – Unprepared/Unprocessed (Shelf Stable),1,35.0,35.0,0.0
+Baking/Cooking Mixes (Frozen),1,59.0,59.0,0.0
+Other Pet Food,1,1.0,1.0,0.0
+Packaged Water,1,507.0,507.0,0.0
+Beef Sausages - Prepared/Processed,1,56.0,56.0,0.0
+Baking/Cooking Mixes/Supplies Variety Packs,1,30.0,30.0,0.0
+Eggs Products/Substitutes,1,35.0,35.0,0.0
+Fresh Pasta,1,175.0,175.0,0.0
+Noodles,1,205.0,205.0,0.0
+Oils Edible - Vegetable or Plant (Shelf Stable),1,14.0,14.0,0.0
+Mussels,1,50.0,50.0,0.0
+Fresh Fruit and Vegetables,1,400.0,400.0,0.0
+"Fresh Meat, Poultry and Seafood",1,120.0,120.0,0.0
+"Includes any products that can be described/observed as a prepared food normally consumed as the last course of a meal. These products have been packaged in such a way as to extend their consumable life. Products include desserts that are biscuit based, bread based, cake/sponge based, dairy based, pastry based and rice based. Excludes products such as Perishable and Frozen Desserts, Ice Cream, Pastries and Cakes, Yogurt.",1,30.0,30.0,0.0
+Sauces - Cooking (Frozen),1,60.0,60.0,0.0
+S/O Fresh Fish Fillets/Steaks,1,10.0,10.0,0.0
+"Ready-made combination meal, frozen dinner, frozen meal, or microwave meal is a pre-packaged frozen full meal. The meal requires no preparation other than cooking and contains all the elements typically contained in a single-serving meal. A ready-made meal (also known as a TV Dinner) must have a main component and at least one additional component such as a side item, a dessert and/or beverage. These products require cooking prior to consumption. These products must be frozen to extend their consumable life.",1,365.0,365.0,0.0
+Cakes - Sweet (Shelf Stable),1,25.0,25.0,0.0
+"Includes any products that can be described/observed as frozen food made from the curd of milk, separated from the whey, sometimes fermented, and usually pressed, cooked, smoked, matured, or heated and mixed with artificial ingredients, such as emulsifiers, colourings and flavourings. These products must be frozen to extend their consumable life. These products include natural, processed cheese, cheese with added ingredients, such as herbs and nuts, in blocks, rolls, slices, grated, cubes, spreadable and portions. Excludes products such as Shelf Stable and Perishable Cheeses, all Cheese Substitutes and Cheese-Based/Flavoured Meals.",1,56.7,56.7,0.0
+"Includes products from animals of the species Gallus gallus domesticus that have been subjected to one or more further manufacturing processes such as being cooked, dried, cured, ground, or reformed.",1,82.21,82.21,0.0
+Chocolate and Chocolate/Sugar Candy Combinations - Confectionery,1,43.0,43.0,0.0
+Fresh Chicken - Whole,1,150.0,150.0,0.0
+Fresh Chicken - Portions,1,40.0,40.0,0.0
+Margarine/Butter,1,5.0,5.0,0.0
+Doodles/ Puffs,1,30.0,30.0,0.0
+Infant Formula,1,230.0,230.0,0.0
+Nutritional Supplements,1,19.0,19.0,0.0
+Pork - Unprepared/Unprocessed,1,100.0,100.0,0.0
+Potato - Instant Meals,1,118.0,118.0,0.0
+Nuts/Seeds – Unprepared/Unprocessed (Shelf Stable),1,30.0,30.0,0.0
+Snack Foods - Multi Packs,1,30.0,30.0,0.0
+Skin Care Preparations,1,14.0,14.0,0.0
+Snack Foods - Dried Fruit,1,30.0,30.0,0.0
+Ice-Cream/Block Single,1,58.0,58.0,0.0
+"Includes any products that can be described/observed as a cereal combining all or some of the following ingredients: oats, muesli, wheat, rice, seeds, bran, fruit, nuts, cereal and honey, which has gone through further manufacturing processes such as cooking, milling, drying and reforming, which will require preparation/cooking prior to consumption. Includes products such as porridge oats, couscous and tapioca. These products have been treated or packaged in such a way as to extend their consumable life.",1,179.0,179.0,0.0
+"Includes any products that can be described/observed as a food made from ground turkey meat, which may be prepared using a specific, regionally based process. The ground meat is mixed with other ingredients such as animal fat, salt, spices, herbs, vegetables or fruit and then typically packed in a casing, which may be link shaped or form a rope or ring, or sold without a casing such as bologna and some frankfurters. Some sausages are cooked during processing and may be preserved by curing, drying in cool air, or smoking.",1,114.0,114.0,0.0
+"Includes any products that can be described/observed as a leavened or unleavened, dough-based baked product. These products do not typically contain eggs and tend to have lower fat content than other dough products such as pastry. These products must be frozen to extend their consumable life. Includes such products as naan, chapatti, loaves, rolls, bagels, focaccia, ciabatta, baguette. Also includes rye bread, bread made from rice flour and part baked bread products.",1,48.76,48.76,0.0
+Grains/Cereal - Not Ready to Eat - (Shelf Stable),1,75.0,75.0,0.0
+Fruit Juice - Not Ready to Drink (Frozen),1,249.0,249.0,0.0
+Biscuits Kids,1,21.0,21.0,0.0
+Wrapped Snacks - Fruit Bars,1,30.0,30.0,0.0
+Fruit Juice - Ready to Drink (Shelf Stable),1,200.0,200.0,0.0
+Tofu,1,112.5,112.5,0.0
+Amino Acid Supplements,1,27.5,27.5,0.0
+Ayurvedic Supplements,1,360.0,360.0,0.0

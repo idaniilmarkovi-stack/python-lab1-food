@@ -1,0 +1,13 @@
+{
+ "periods_total": 139,
+ "periods_empty": 27,
+ "start_full": "2013-06-01",
+ "end_full": "2024-12-01",
+ "dropped_last": [
+  "2024-12-01",
+  16
+ ],
+ "start": "2016-05-01",
+ "end": "2024-11-01",
+ "periods_window": 103
+}

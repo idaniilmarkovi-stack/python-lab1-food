@@ -1,0 +1,9 @@
+{
+ "pair": [
+  "serving_size_std",
+  "package_weight_g"
+ ],
+ "pearson": 0.22668574888949347,
+ "spearman": 0.3240368169241412,
+ "gap": -0.09735106803464774
+}

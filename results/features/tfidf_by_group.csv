@@ -1,0 +1,16 @@
+﻿Группа,Ранг,Слово,TF-IDF в группе,TF-IDF по набору
+Candy,1,yellow,0.1309,0.0619
+Candy,2,sugar,0.1203,0.0607
+Candy,3,artificial,0.1223,0.0627
+Candy,4,red,0.1109,0.0562
+Candy,5,blue,0.0982,0.0457
+Cheese,1,cheese,0.1808,0.0726
+Cheese,2,pasteurized,0.176,0.0708
+Cheese,3,enzymes,0.1718,0.069
+Cheese,4,milk,0.1725,0.0864
+Cheese,5,salt,0.1599,0.0772
+Soda,1,carbonated,0.1765,0.029
+Soda,2,benzoate,0.1405,0.0244
+Soda,3,water,0.1554,0.0434
+Soda,4,potassium,0.1258,0.0302
+Soda,5,high,0.1115,0.0211

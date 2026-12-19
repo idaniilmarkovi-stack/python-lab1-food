@@ -1,0 +1,7 @@
+﻿Источник,Колонок,Примеры,Отброшено при отборе
+Категории,4,"brand_owner_freq, brand_name_freq, category_freq, data_source","market_country, preparation_state_code"
+Дата,5,"year, month, weekday, is_weekend","days_since_start, has_discontinued"
+Агрегаты по группе,4,"group_med_text_len, dev_text_len, group_med_pkg_g, dev_pkg_g",group_n
+Текст,14,"text_len, avg_word_len, upper_share, first_ingredient_len","n_words, n_commas, no_ingredients, has_allergen_block"
+Исходные числовые,2,"package_weight_g, has_package_weight","package_weight_ml, gtin_format_ok"
+Итого,29,,11

@@ -1,0 +1,10 @@
+{
+ "flag": "has_sugar",
+ "overall_with": 38.0,
+ "overall_without": 28.0,
+ "overall_diff": 10.0,
+ "n_groups": 12,
+ "n_opposite": 1,
+ "n_zero": 3,
+ "paradox": false
+}

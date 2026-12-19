@@ -150,3 +150,9 @@ H1_LIMIT = 3.0                       # различие медиан, важно
 H2_LIMIT = 3.0
 H3_LIMIT_PP = 5.0                    # различие долей, важное для предметной области, процентных пунктов
 CORR_SAMPLE = 500_000                # строк для матриц корреляции
+
+# ------------------------------------------------------------ сервис и окно (работа 4)
+SERVICE_MODEL = MODELS / "service_model.joblib"        # облегчённая модель сервиса
+SERVICE_META = MODELS / "service_meta.json"            # признаки, метрики, версия
+IMPORTANCE_JSON = MODELS / "importance.json"           # топ признаков полной модели из работы 3
+SERVICE_SOURCES = ("GDSN", "LI")                       # допустимые значения data_source

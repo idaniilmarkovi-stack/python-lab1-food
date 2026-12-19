@@ -1,0 +1,20 @@
+{
+ "statistic": 38548.60239418993,
+ "p": 0.0,
+ "n_groups": 6,
+ "n_pairs": 15,
+ "n_significant": 15,
+ "n_significant_and_relevant": 5,
+ "medians": {
+  "Popcorn, Peanuts, Seeds & Related Snacks": 30.0,
+  "Candy": 30.0,
+  "Cheese": 28.0,
+  "Cookies & Biscuits": 30.0,
+  "Chips, Pretzels & Snacks": 28.0,
+  "Chocolate": 35.0
+ },
+ "spread": 7.0,
+ "highest": "Chocolate",
+ "lowest": "Cheese",
+ "verdict": "H0 отвергнута; различие важно для предметной области"
+}
