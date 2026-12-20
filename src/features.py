@@ -274,49 +274,6 @@ def feature_columns(feat: pd.DataFrame) -> list[str]:
     return [c for c in feat.columns if c not in [KEY, TARGET] + SERVICE]
 
 
-# ------------------------------------------------------------------ признаки для сервиса (работа 4)
-# Признаки, которые можно построить из полей запроса /predict. Без brand_owner_freq и brand_name_freq:
-# частоты брендов в витрине есть, а словаря «бренд -> частота» у сервиса нет.
-SERVICE_FEATURES = [
-    "category_freq", "group_med_text_len", "dev_text_len", "group_med_pkg_g", "dev_pkg_g",
-    "text_len", "avg_word_len", "upper_share", "first_ingredient_len", "n_parens", "n_percent", "n_entities",
-    *[f"has_{w}" for w in cfg.WORD_FLAGS],
-    "package_weight_g", "has_package_weight", "year", "month", "weekday", "is_weekend", "avail_lag_days",
-    "data_source",
-]
-GROUP_STAT_COLUMNS = ["category_freq", "group_med_text_len", "group_med_pkg_g"]
-
-
-def group_stat_table(feat: pd.DataFrame) -> pd.DataFrame:
-    """Агрегаты по группе из витрины: значения внутри группы одинаковы, берётся первое непустое."""
-    g = feat["branded_food_category"].astype("object")
-    return feat.groupby(g)[GROUP_STAT_COLUMNS].first()
-
-
-def request_features(raw: pd.DataFrame, group_stats: pd.DataFrame) -> pd.DataFrame:
-    """Признаки по исходным полям записи. Те же функции text_features и date_features собирают витрину.
-
-    raw: group, ingredients, package_weight_g, package_volume_ml, modified_date, available_date, data_source.
-    group_stats: таблица group_stat_table(витрина). Группа обязана в ней быть."""
-    txt = text_features(raw["ingredients"])
-    modified = pd.to_datetime(raw["modified_date"])
-    available = pd.to_datetime(raw["available_date"])
-    dates = date_features(modified, available, pd.Series(pd.NaT, index=raw.index, dtype=modified.dtype))
-    g = group_stats.reindex(raw["group"].astype("object").to_numpy())
-    pkg_g = pd.to_numeric(raw["package_weight_g"]).astype("float32")
-    pkg_ml = pd.to_numeric(raw["package_volume_ml"]).astype("float32")
-    out = pd.concat([txt, dates], axis=1)
-    out["category_freq"] = g["category_freq"].to_numpy("float32")
-    out["group_med_text_len"] = g["group_med_text_len"].to_numpy("float32")
-    out["dev_text_len"] = (txt["text_len"].to_numpy("float32") - out["group_med_text_len"].to_numpy("float32"))
-    out["group_med_pkg_g"] = g["group_med_pkg_g"].to_numpy("float32")
-    out["dev_pkg_g"] = pkg_g.to_numpy("float32") - out["group_med_pkg_g"].to_numpy("float32")
-    out["package_weight_g"] = pkg_g.to_numpy("float32")
-    out["has_package_weight"] = (pkg_g.notna() | pkg_ml.notna()).to_numpy()
-    out["data_source"] = raw["data_source"].astype("object").to_numpy()
-    return out[SERVICE_FEATURES]
-
-
 def describe_sources(kept: list[str], dropped: dict[str, str]) -> pd.DataFrame:
     """Таблица состава витрины по источникам (таблица 7 отчёта)."""
     rows = []

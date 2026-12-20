@@ -2,7 +2,7 @@
 
 Система работает с каталогом брендированных пищевых продуктов США ([USDA FoodData Central](https://fdc.nal.usda.gov/download-datasets), около 2 млн записей). Сервис на FastAPI отдаёт состояние, статистику по категории продукта, важность признаков и предсказание размера порции (г или мл). Окно на Tkinter показывает ответы сервиса: оно не читает файлы набора и не загружает модель.
 
-![Окно с ответом на предсказание](docs/window.png)
+![Окно с ответом на предсказание](docs/Window.jpg)
 
 Лабораторные работы 1-3 (очистка, анализ, модели) лежат в `src/` и `notebooks/`, описание набора - в [DATASET.md](DATASET.md), описание витрины признаков - в [FEATURES.md](FEATURES.md).
 
@@ -39,7 +39,7 @@ poetry config virtualenvs.in-project true
 poetry install
 ```
 
-На Linux и macOS вместо двух строк про `.venv` и `Activate.ps1`:
+Если PowerShell отвечает, что команда `py` не найдена, создайте окружение командой `python -m venv .venv` (должен показывать `python --version` 3.12.14). На Linux и macOS вместо двух строк про `.venv` и `Activate.ps1`:
 
 ```
 python3.12 -m venv .venv
@@ -127,6 +127,8 @@ poetry run pytest -q
 | В окне «Ошибка 422: неверные поля: ...» | значение поля не подходит под ограничение | исправьте поле по таблице полей выше |
 | В окне «Категория ... не найдена» | такой категории нет в витрине | возьмите название из подсказки «Похожие» |
 | `ModuleNotFoundError: No module named '_tkinter'` или окно не открывается | не установлен Tkinter | Linux: `sudo apt install python3-tk`; Windows: переустановите Python с галочкой «tcl/tk and IDLE» |
+| `Current Python version (3.12.x) is not allowed by the project (==3.12.14)` при `poetry install` | проект требует ровно Python 3.12.14, а установлена другая версия | установите Python 3.12.14 с [python.org](https://www.python.org/downloads/), создайте окружение этой версией (`py -3.12 -m venv .venv`) и повторите `poetry install` |
+| `py : Имя "py" не распознано` при создании окружения | не установлен запускатор `py` или его нет в PATH | выполните `python --version` (нужна 3.12.14) и создайте окружение командой `python -m venv .venv` |
 | `ModuleNotFoundError: No module named 'src'` | команда запущена не из корня проекта | перейдите в папку `python-lab1-food` |
 
 ## Другие работы
